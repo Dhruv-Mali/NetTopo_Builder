@@ -1,0 +1,5 @@
+Local Interface: ge-0/0/1
+System name: DIST-JUNIPER-01
+Port description: ge-0/0/47
+System capabilities: Bridge Router
+Management address: 10.10.10.4

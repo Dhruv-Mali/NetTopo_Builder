@@ -1,0 +1,6 @@
+Local Intf: Ethernet1
+System Name: SPINE-ARISTA-01
+Port id: Ethernet49
+System Capabilities: B, R
+Management Address: 10.10.10.5
+System Description: Arista EOS

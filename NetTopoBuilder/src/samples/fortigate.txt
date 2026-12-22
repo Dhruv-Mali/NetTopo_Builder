@@ -1,0 +1,6 @@
+name: FW-EDGE-01
+port: port2
+port-id: port1
+capabilities: Bridge Router
+mgmt-ip: 10.10.10.6
+description: FortiGate 200F

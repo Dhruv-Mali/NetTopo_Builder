@@ -1,0 +1,6 @@
+Local Port: ethernet1/1
+System Name: PA-EDGE-01
+Port ID: ethernet1/2
+System Capabilities: Router
+Management Address: 10.10.10.7
+System Description: Palo Alto Networks PA-3220

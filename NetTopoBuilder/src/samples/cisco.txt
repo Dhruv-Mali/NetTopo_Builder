@@ -1,0 +1,7 @@
+Local Intf: GigabitEthernet1/0/1
+Chassis id: 0011.2233.4455
+Port id: GigabitEthernet1/0/48
+System Name: CORE-SW-01
+System Description: Cisco IOS Software, C9300-48P
+System Capabilities: B, R
+Management Address: 10.10.10.2

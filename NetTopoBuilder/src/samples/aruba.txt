@@ -1,0 +1,6 @@
+Local Port: 1/1/1
+System Name: ACCESS-ARUBA-01
+Port ID: 1/1/48
+System Capabilities: Bridge
+Management Address: 10.10.10.3
+System Description: Aruba CX 6300M

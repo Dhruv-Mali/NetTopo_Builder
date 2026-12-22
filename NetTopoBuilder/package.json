@@ -1,0 +1,7 @@
+{
+  "name":"nettopo-builder","version":"1.0.0","private":true,"description":"Desktop LLDP network topology builder",
+  "main":"dist-electron/main.js",
+  "scripts":{"dev":"concurrently -k \"vite\" \"wait-on http://localhost:5173 && electron .\"","build":"tsc --noEmit && vite build && tsc -p electron/tsconfig.json","dist:win":"npm run build && electron-builder --win nsis","test":"vitest run","test:watch":"vitest"},
+  "dependencies":{"@xyflow/react":"^12.3.6","dagre":"^0.8.5","html-to-image":"^1.11.11","jspdf":"^2.5.2","jszip":"^3.10.1","lucide-react":"^0.468.0","react":"^18.3.1","react-dom":"^18.3.1","zustand":"^5.0.2"},
+  "devDependencies":{"@types/dagre":"^0.7.52","@types/node":"^22.10.2","@types/react":"^18.3.18","@types/react-dom":"^18.3.5","@vitejs/plugin-react":"^4.3.4","autoprefixer":"^10.4.20","concurrently":"^9.1.2","electron":"^33.2.1","electron-builder":"^25.1.8","postcss":"^8.4.49","tailwindcss":"^3.4.17","typescript":"^5.7.2","vite":"^6.0.5","vitest":"^2.1.8","wait-on":"^8.0.1"}
+}
