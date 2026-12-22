@@ -7,9 +7,9 @@ NetTopo Builder is an Electron desktop network-diagram editor. Build a topology 
 - Node.js 20 LTS or newer (includes npm)
 
 ## Install and run
-Open PowerShell in `D:\Projects\NetTopoBuilder`:
+Open a terminal in the repository root (the folder containing `package.json`):
 
-```powershell
+```sh
 npm install
 npm run dev
 ```
@@ -18,15 +18,15 @@ Vite serves the React UI and Electron opens the desktop window. For browser-only
 
 ## Build Windows installer
 
-```powershell
+```sh
 npm run dist:win
 ```
 
-The NSIS installer is generated under `release\NetTopo Builder Setup 1.0.0.exe` (exact filename may include version/architecture).
+The NSIS installer is generated under `release/` (the exact filename includes the version and architecture).
 
 ## Tests
 
-```powershell
+```sh
 npm test
 ```
 
